@@ -49,20 +49,26 @@
     }
     @media(max-width:700px){main{padding:24px 14px 54px}.intro{margin-bottom:18px}.card{padding:16px;border-radius:16px}.card>p{margin-bottom:14px}.parts{grid-template-columns:1fr;gap:10px}.part{padding:14px;border-radius:12px}.part p{margin-bottom:12px}.more{margin-top:18px}.pills{margin-top:10px}.top{align-items:center}.brand span{display:none}.brand img{width:60px;height:54px}.back{font-size:.9rem}}
 
-    .card.refresher{max-width:620px;padding:16px 18px;border-radius:14px;box-shadow:none}
-    .refresher h2{font-size:1.2rem;margin-bottom:6px}
-    .refresher>p{font-size:.875rem;line-height:1.45;margin-bottom:10px}
-    .course-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:10px;padding:8px 0;border-top:1px solid #e2e8f0}
-    .course-row h3{font-size:1rem;line-height:1.4;margin:0;font-weight:600}
-    .course-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-    .course-link{display:flex;align-items:center;justify-content:center;min-height:44px;padding:6px 8px;border:1px solid #cbd5e1;border-radius:8px;background:#f8fafc;color:#1e293b;font-size:.875rem;font-weight:600;text-align:center;line-height:1.35;text-decoration:none}
-    .course-link:hover{background:#e5f3ef;border-color:#83b8bf}
-    .course-link:focus-visible{outline:3px solid #246f7c;outline-offset:2px}
-    .refresher .note{font-size:.875rem;line-height:1.45;margin:8px 0 0!important}
-    @media(max-width:540px){
-      .card.refresher{padding:14px}
-      .course-row{grid-template-columns:minmax(0,1fr);gap:5px;padding:8px 0}
-    }
+    .required{border-top:5px solid #246f7c}
+    .required-label{display:inline-block;font-size:.8rem;font-weight:800;color:#205e6a;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+    .validity{background:#fff8e8;border:1px solid #e6cb8c;border-radius:12px;padding:14px 16px;margin:18px 0 24px;color:#634b18}
+    .validity p{margin:0}
+    .step{border-top:1px solid #e2e8f0;padding:20px 0}
+    .step:last-child{padding-bottom:0}
+    .step h3{font-size:1.15rem;color:#205e6a;margin:0 0 8px}
+    .step p{margin:0 0 12px}
+    .step ol,.step ul{padding-left:1.5rem;margin:8px 0 12px}
+    .step li{margin:5px 0}
+    .team-code{font-weight:800;background:#e5f3f4;border:1px solid #b9d9dc;border-radius:6px;padding:2px 8px;white-space:nowrap}
+    .route-card{display:flex;flex-direction:column;gap:8px}
+    .route-card p{margin:0}
+    .route-card .button{align-self:flex-start;margin-top:auto}
+    .answer-note{font-weight:700;color:#205e6a;margin-bottom:12px!important}
+    .certificate{background:#f0f8fa;border:1px solid #c4e1e6;border-radius:12px;padding:15px;margin:12px 0}
+    .certificate p:last-child{margin:0}
+    .resource-links{display:flex;flex-wrap:wrap;gap:10px}
+    a:focus-visible{outline:3px solid #246f7c;outline-offset:3px}
+    @media(max-width:700px){.step{padding:16px 0}.validity{margin:12px 0 17px}.parts{gap:12px}.route-card .button{width:100%}.resource-links .button{width:100%}}
   </style>
 </head>
 <body>
@@ -73,29 +79,78 @@
   </div>
 </header>
 <main>
-  <div class="eyebrow">For new and current volunteers</div>
+  <div class="eyebrow">For volunteers and fosters</div>
   <h1>Volunteer Training</h1>
-  <p class="intro">A home for cat room training, annual refreshers, and trainer resources.</p>
+  <p class="intro">Required ASPCA training, cat room guides, and trainer resources.</p>
 
-  <section class="card computer-guide" aria-labelledby="computer-guide-title" style="margin-bottom:22px;max-width:620px">
-    <h2 id="computer-guide-title">New Volunteer Computer Guide</h2>
-    <p>Start-to-finish help with scheduling, store instructions, the Daily Form, Cleaning, notes, food, and supplies.</p>
-    <a class="button" href="how-to/volunteer-computer-guide.html">Read the guide</a>
-    <p class="note">Opens right here in your browser. No download needed.</p>
+  <section class="card required" aria-labelledby="aspca-title">
+    <div class="required-label">Required • Annual training</div>
+    <h2 id="aspca-title">2027 ASPCA Training</h2>
+    <p>New York Companion Animal Care Standards Act Training is required for everyone who handles animals, including volunteers and fosters. RTPA must retain your completion certificate for audit purposes.</p>
+    <div class="validity">
+      <p><strong>Already completed the 2026 training?</strong> Your certificate remains valid for one full year from the date you completed it. You do not need to take the 2027 training until that year has passed.</p>
+    </div>
+
+    <div class="step">
+      <h3>1. Create an account or sign in</h3>
+      <p>Use your own name and email address. If creating a new account, enter the RTPA team code: <span class="team-code">RTPALearn</span>. Finish the welcome-email setup.</p>
+      <div class="actions"><a class="button secondary" href="https://learn.aspca.org/self-signup/" target="_blank" rel="noopener noreferrer">Create ASPCA account</a></div>
+    </div>
+    <div class="step">
+      <h3>2. Open the 2027 learning path</h3>
+      <p>Click <strong>Start</strong> or <strong>Continue This Learning Path</strong>, then complete <strong>CASA 2027: Start Here</strong>.</p>
+      <a class="button" href="https://learn.aspca.org/?LP=629462" target="_blank" rel="noopener noreferrer">Start / continue 2027 ASPCA training</a>
+    </div>
+    <div class="step">
+      <h3>3. Choose your training option and download the answer key</h3>
+      <p>There are seven topics. Choose <strong>one option per topic</strong>; both options count toward the same overall certificate. You do not need to complete both.</p>
+      <p class="answer-note">Both 2027 answer keys are available right here for you to use while completing your training. Download the one that matches your chosen option.</p>
+      <div class="parts">
+        <div class="part route-card">
+          <h3>Test &amp; Learn</h3>
+          <p>More questions, less lesson time. 15 questions per topic (105 total). Select your answer, click Submit, and use the feedback to learn from any incorrect answers. Click Continue or Exit as prompted.</p>
+          <p><strong>Includes step-by-step directions and the answer key.</strong></p>
+          <a class="button" href="downloads/RTPA_ASPCA_2027_Test_and_Learn_Cheat_Sheet.pdf" target="_blank" rel="noopener noreferrer">Open Test &amp; Learn answer key (PDF)</a>
+        </div>
+        <div class="part route-card">
+          <h3>Core</h3>
+          <p>Fewer questions, more lessons. Work through the pages, videos, tabs, activities and review questions. Some videos and activities must be completed before Next becomes available.</p>
+          <p><strong>Includes step-by-step directions and the answer key.</strong></p>
+          <a class="button" href="downloads/RTPA_ASPCA_2027_Core_Cheat_Sheet.pdf" target="_blank" rel="noopener noreferrer">Open Core answer key (PDF)</a>
+        </div>
+      </div>
+      <p class="note">The unused option may still show 0%. Surveys marked Optional may be skipped.</p>
+    </div>
+    <div class="step">
+      <h3>4. Finish all seven topics and reach 100%</h3>
+      <ul>
+        <li>Animal Cruelty</li>
+        <li>Infectious Diseases</li>
+        <li>Required Documentation and Data Entry</li>
+        <li>Sanitation Procedures</li>
+        <li>Zoonotic Diseases</li>
+        <li>Body Language and Normal Behaviors</li>
+        <li>Humane Handling Techniques</li>
+      </ul>
+      <p>Return to the learning path after each topic and continue until the full program shows <strong>100%</strong>.</p>
+    </div>
+    <div class="step">
+      <h3>5. Download and email your main certificate</h3>
+      <p>Once your full training shows 100%, open <strong>Achievements</strong> and look under <strong>Certificates</strong>. Download the overall completion certificate as a PDF.</p>
+      <div class="certificate"><p><strong>New York Companion Animal Care Standards Act Training (2027)</strong></p><p>Only this one main PDF is required. Do not send individual topic certificates.</p></div>
+      <p>Email the PDF to <strong>rescuedtreasurescats@gmail.com</strong> with the subject <strong>Cert</strong>. Include your full name and attach the certificate.</p>
+      <a class="button" href="mailto:rescuedtreasurescats@gmail.com?subject=Cert">Email your certificate</a>
+      <p class="note">Need help getting started, navigating the training or downloading your certificate? <a href="mailto:rescuedtreasurescats@gmail.com?subject=ASPCA%20Training%20Help">Contact the RTPA cats team.</a></p>
+    </div>
   </section>
 
-  <section class="card refresher" aria-labelledby="refresher-title">
-    <h2 id="refresher-title">2026 Refresher Training</h2>
-    <p>Read each guide, then take both quizzes. Pass with 80%; retakes are welcome.</p>
-    <div class="course-row">
-      <h3>Part 1 · Cat room basics</h3>
-      <div class="course-links"><a class="course-link" href="https://script.google.com/macros/s/AKfycbwtxDLC3x8yzoKmpGn_ft7lEb1qj-vk6H00AXc1m2mGdwy0HTKAak5IXe_I1s_s81in/exec?page=checklist" target="_blank" rel="noopener noreferrer">Read checklist</a><a class="course-link" href="https://docs.google.com/forms/d/e/1FAIpQLScYRAUeHBsjJw0LmDRxLcNawgnsp3JN_ONO4AMsOUpG9E4sKg/viewform" target="_blank" rel="noopener noreferrer">Take Part 1 quiz</a></div>
+  <section class="card more computer-guide" aria-labelledby="computer-guide-title">
+    <h2 id="computer-guide-title">New Volunteer Computer Guide</h2>
+    <p>Start-to-finish help with scheduling, store instructions, the Daily Form, Cleaning, notes, food, and supplies.</p>
+    <div class="resource-links">
+      <a class="button" href="how-to/volunteer-computer-guide.html">Read the guide</a>
+      <a class="button secondary" href="downloads/RTPA_New_Volunteer_Computer_Guide.pdf" target="_blank" rel="noopener noreferrer">Printable guide (PDF)</a>
     </div>
-    <div class="course-row">
-      <h3>Part 2 · Safe handling</h3>
-      <div class="course-links"><a class="course-link" href="sop/psp-cat-room-safe-handling.html">Read SOP</a><a class="course-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfSlL13uC3YdWuM5r9JNhbo2ATNo0YWvUJbge8kKk-AwMCObQ/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">Take Part 2 quiz</a></div>
-    </div>
-    <p class="note">Once you pass, we record your completion date on the volunteer list. Questions? Ask a coordinator.</p>
   </section>
 
   <section class="card more" aria-labelledby="trainers-title">
@@ -107,6 +162,8 @@
   <section class="more" aria-labelledby="more-title">
     <h2 id="more-title">More training resources</h2>
     <div class="pills">
+      <a class="pill" href="https://script.google.com/macros/s/AKfycbwtxDLC3x8yzoKmpGn_ft7lEb1qj-vk6H00AXc1m2mGdwy0HTKAak5IXe_I1s_s81in/exec?page=checklist" target="_blank" rel="noopener noreferrer">Cat Room Basics Checklist</a>
+      <a class="pill" href="sop/psp-cat-room-safe-handling.html">Safe Handling SOP</a>
       <a class="pill" href="https://docs.google.com/document/d/1BE_inKh50bLNo3OeF8G61bUyaDlDCmCpZKw16lUclCw/edit" target="_blank" rel="noopener noreferrer">📋 Hard Rd Shadower/Trainer Checklist</a>
       <a class="pill" href="how-to/">📁 HOW TO Guides</a>
     </div>
